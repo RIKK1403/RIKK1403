@@ -1,6 +1,6 @@
 <h3 align="center">A passionate frontend developer from Indonesia</h3>
 
-All of my projects are available at [www.vibebuild.store](www.vibebuild.store)
+All of my projects are available at [www.vibebuild.store](https://vibebuild.store/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
